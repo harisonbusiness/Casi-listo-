@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMF EXCLUSIVE</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* HEADER PARALLAX */
+    header {
+      height: 100vh;
+      background: url('logo.jpg') center/contain no-repeat;
+      background-attachment: fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(1.05); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(5px);
+      z-index: 10;
+      animation: slideDown 1.5s ease;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(0); }
+    }
+
+    nav h1 {
+      font-size: 28px;
+      letter-spacing: 4px;
+      font-weight: 700;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #c9a86a;
+    }
+
+    /* PRODUCT GRID */
+    .products {
+      padding: 60px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      animation: fadeUp 1.6s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform: translateY(40px); }
+      to { opacity:1; transform: translateY(0); }
+    }
+
+    .product {
+      background: #111;
+      padding: 20px;
+      border-radius: 14px;
+      transition: 0.3s;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,255,255,0.1);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    /* CART BUTTON */
+    #cartBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #c9a86a;
+      color: #000;
+      padding: 18px 24px;
+      border-radius: 50px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 0 18px rgba(0,0,0,0.4);
+      transition: 0.3s;
+      z-index: 20;
+      animation: popIn 1.2s ease;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0); }
+      100% { transform: scale(1); }
+    }
+
+    #cartBtn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(255,255,255,0.3);
+    }
+
+    /* CONTACT */
+    #contact {
+      padding: 80px 20px;
+      text-align:center;
+      animation: fadeUp 1.6s ease;
+    }
+
+    #contact a{
+      color:#c9a86a;
+      font-size:20px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    #contact a:hover{
+      color:#fff;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      opacity:0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h1>CMF EXCLUSIVE</h1>
+    <div>
+      <a href="#products">Productos</a>
+      <a href="#contact">Contacto</a>
+    </div>
+  </nav>
+
+  <header></header>
+
+  <!-- PRODUCT SECTION -->
+  <section class="products" id="products">
+    <div class="product">
+      <img src="logo.jpg" />
+      <h3>Producto 1</h3>
+      <p>$120</p>
+    </div>
+    <div class="product">
+      <img src="logo.jpg" />
+      <h3>Producto 2</h3>
+      <p>$140</p>
+    </div>
+    <div class="product">
+      <img src="logo.jpg" />
+      <h3>Producto 3</h3>
+      <p>$160</p>
+    </div>
+  </section>
+
+  <!-- CART FLOAT BTN -->
+  <div id="cartBtn">🛒 Carrito</div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contacto</h2>
+    <a href="https://www.instagram.com/carli_moda_fashion_exclusive?igsh=MWdvenE5czh3cjFpcw==" target="_blank">Instagram Oficial</a>
+  </section>
+
+  <footer>
+    © 2025 CMF EXCLUSIVE — All Rights Reserved
+  </footer>
+
+</body>
+</html>
